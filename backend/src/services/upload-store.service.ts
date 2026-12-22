@@ -106,7 +106,6 @@ function signPayload(payload: string): string {
   const secret = process.env.UPLOAD_SIGNING_SECRET || 'dev-upload-signing-secret';
   return createHmac('sha256', secret).update(payload).digest('base64url');
 }
-=======
 
 /**
  * Raised when the object storage provider (e.g. S3) rejects or fails an

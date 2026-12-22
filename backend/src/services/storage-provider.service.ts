@@ -91,7 +91,6 @@ export function resolveSignedUrlExpiry(expiresInSeconds?: number): number {
   }
   return Math.min(Math.floor(expiresInSeconds), MAX_SIGNED_URL_EXPIRY_SECONDS);
 }
-=======
 
 const MAGIC_BYTES: Record<string, { bytes: number[]; offset?: number }> = {
   'image/jpeg': { bytes: [0xff, 0xd8, 0xff] },

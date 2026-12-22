@@ -331,6 +331,9 @@ export class MetricsService {
       name: 'webhook_rejects_total',
       help: 'Total number of rejected webhook deliveries by reason',
       labelNames: ['reason'] as const,
+      registers: [this.registry],
+    });
+
     // SLO: Queue lag (SLO-5) — age of the oldest pending job in each queue.
     this.queueLagSeconds = new promClient.Gauge({
       name: 'queue_lag_seconds',
