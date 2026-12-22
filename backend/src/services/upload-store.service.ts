@@ -279,6 +279,9 @@ export const uploadStore = {
       throw new SignedUrlError();
     }
     return record;
+  },
+
+  /**
    * Cancel a pending upload. Completed uploads cannot be cancelled; returns
    * false when the record is missing or no longer pending.
    */
